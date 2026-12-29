@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | North Star Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/bakery-logo_c.png" alt="North Star Bakery home" width="64" height="64"><span>North Star Bakery<small>Baked for our neighborhood</small></span></a>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" class="page page-contact">
+    <h1>Contact and preorder requests</h1>
+    <p>Tell us what you have in mind. This demonstration form does not
+      process orders or send a request; please confirm details directly with
+      the bakery before arranging pickup.</p>
+    <section>
+      <h2>Location and hours</h2>
+      <p>Sample location: 100 Main Street, your neighborhood.</p>
+      <p>Sample hours: Tuesday–Saturday, 7:00 a.m.–3:00 p.m.</p>
+      <p>These details are examples for this class project.</p>
+    </section>
+    <section>
+      <h2>Send an inquiry</h2>
+      <form action="#request-notice" method="get">
+        <fieldset>
+          <legend>Your contact information</legend>
+          <p><label for="name">Name (required)</label><br>
+            <input id="name" name="name" type="text" autocomplete="name" required></p>
+          <p><label for="email">Email (required)</label><br>
+            <input id="email" name="email" type="email" autocomplete="email" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Request details</legend>
+          <p><label for="request-type">Request type (required)</label><br>
+            <select id="request-type" name="request-type" required>
+              <option value="">Choose one</option>
+              <option value="preorder">Preorder inquiry</option>
+              <option value="question">General question</option>
+            </select></p>
+          <p><label for="pickup-date">Preferred pickup date, if applicable</label><br>
+            <input id="pickup-date" name="pickup-date" type="date"></p>
+          <p><label for="items">Item details or question (required)</label><br>
+            <textarea id="items" name="items" rows="4" cols="40" required></textarea></p>
+          <p><label for="allergies">Allergy notes, if applicable</label><br>
+            <textarea id="allergies" name="allergies" rows="3" cols="40"></textarea></p>
+        </fieldset>
+        <button type="submit">Review request</button>
+      </form>
+      <p id="request-notice">This sample form is for demonstration only and
+        does not transmit a request to the bakery.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>North Star Bakery &middot; Neighborhood bakery</p>
+    <p><a href="contact.html">Contact and pickup information</a></p>
+  </footer>
+</body>
+</html>
